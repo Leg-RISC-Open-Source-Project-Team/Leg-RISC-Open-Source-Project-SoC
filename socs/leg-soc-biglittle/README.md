@@ -15,9 +15,9 @@ From the IP repository root, put Python 3.8+, Arm GNU Embedded tools
 ```sh
 make sim-smp
 # Equivalent full suite
-python cores/leg-soc-biglittle/run_smp.py
+python socs/leg-soc-biglittle/run_smp.py
 # Selected cases
-python cores/leg-soc-biglittle/run_smp.py 11 22 24 26
+python socs/leg-soc-biglittle/run_smp.py 11 22 24 26
 ```
 
 The numbered cases encode big then little CPU count. Logs and generated
@@ -27,7 +27,7 @@ monitor), `max9` (standalone CPU), `pair` (original 1+1) and `legacy`
 
 ### Interconnect contract
 
-- One outstanding registered write per CPU. The [arbiter](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/cores/leg-scu/rtl/leg_write_arbiter.sv)
+- One outstanding registered write per CPU. The [arbiter](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/socs/leg-scu/rtl/leg_write_arbiter.sv)
   advances past the actual winner. A continuously requesting CPU wins within
   N cycles. SRAM and MMIO share this write channel. Reads use independent
   zero-wait ports. Only an accepted SRAM write forwards enabled bytes.

@@ -8,9 +8,9 @@ CORE      ?= radix-embedded0
 BUILD_DIR ?= build
 
 # Common shared RTL packages/units
-E3_RTL    := cores/radix-embedded3/rtl
-SCU_RTL   := cores/leg-scu/rtl
-M9_RTL    := cores/radix-max9/rtl
+E3_RTL    := socs/radix-embedded3/rtl
+SCU_RTL   := socs/leg-scu/rtl
+M9_RTL    := socs/radix-max9/rtl
 
 COMMON_SV := \
 	$(E3_RTL)/legv7_pkg.sv \
@@ -22,34 +22,34 @@ COMMON_SV := \
 RTL_leg-scu := \
 	$(SCU_RTL)/leg_scu.sv
 TOP_leg-scu := leg_scu
-TB_leg-scu  := cores/leg-scu/tb/tb_leg_scu.sv
+TB_leg-scu  := socs/leg-scu/tb/tb_leg_scu.sv
 TBTOP_leg-scu := tb_leg_scu
 
 RTL_leg-fabric-mc := \
 	$(COMMON_SV) \
 	$(E3_RTL)/embedded3_core.sv \
 	$(E3_RTL)/radix_embedded3_core.sv \
-	cores/leg-fabric-mc/rtl/leg_fabric_mc.sv \
-	cores/leg-fabric-mc/rtl/radix_embedded3_mc_cluster.sv
+	socs/leg-fabric-mc/rtl/leg_fabric_mc.sv \
+	socs/leg-fabric-mc/rtl/radix_embedded3_mc_cluster.sv
 TOP_leg-fabric-mc := radix_embedded3_mc_cluster
-TB_leg-fabric-mc  := cores/leg-fabric-mc/tb/tb_e3_multicore.sv
+TB_leg-fabric-mc  := socs/leg-fabric-mc/tb/tb_e3_multicore.sv
 TBTOP_leg-fabric-mc := tb_e3_multicore
 
 RTL_radix-embedded0 := \
 	$(COMMON_SV) \
-	cores/radix-embedded0/rtl/radix_embedded0_core.sv \
-	cores/radix-embedded0/rtl/radix_embedded0_mcu_soc.sv
+	socs/radix-embedded0/rtl/radix_embedded0_core.sv \
+	socs/radix-embedded0/rtl/radix_embedded0_mcu_soc.sv
 TOP_radix-embedded0 := radix_embedded0_mcu_soc
-TB_radix-embedded0  := cores/radix-embedded0/tb/tb_radix_embedded0.sv
+TB_radix-embedded0  := socs/radix-embedded0/tb/tb_radix_embedded0.sv
 TBTOP_radix-embedded0 := tb_radix_embedded0
 
 RTL_radix-embedded0plus := \
 	$(COMMON_SV) \
-	cores/leg-fabric-mc/rtl/leg_fabric_mc.sv \
-	cores/radix-embedded0plus/rtl/radix_embedded0plus_core.sv \
-	cores/radix-embedded0plus/rtl/radix_embedded0plus_dual_mcu_soc.sv
+	socs/leg-fabric-mc/rtl/leg_fabric_mc.sv \
+	socs/radix-embedded0plus/rtl/radix_embedded0plus_core.sv \
+	socs/radix-embedded0plus/rtl/radix_embedded0plus_dual_mcu_soc.sv
 TOP_radix-embedded0plus := radix_embedded0plus_dual_mcu_soc
-TB_radix-embedded0plus  := cores/radix-embedded0plus/tb/tb_radix_embedded0plus.sv
+TB_radix-embedded0plus  := socs/radix-embedded0plus/tb/tb_radix_embedded0plus.sv
 TBTOP_radix-embedded0plus := tb_radix_embedded0plus
 
 RTL_radix-embedded3 := \
@@ -59,40 +59,40 @@ RTL_radix-embedded3 := \
 	$(E3_RTL)/embedded3_soc.sv \
 	$(E3_RTL)/embedded3_mcu_soc.sv
 TOP_radix-embedded3 := embedded3_mcu_soc
-TB_radix-embedded3  := cores/radix-embedded3/tb/tb_embedded3.sv
+TB_radix-embedded3  := socs/radix-embedded3/tb/tb_embedded3.sv
 TBTOP_radix-embedded3 := tb_embedded3
 
 RTL_radix-rt4 := \
-	cores/radix-rt4/rtl/legv7_pkg.sv \
-	cores/radix-rt4/rtl/legv7_alu_shifter.sv \
-	cores/radix-rt4/rtl/legv7_a32_decoder.sv \
-	cores/radix-rt4/rtl/legv7_t32_decoder.sv \
-	cores/radix-rt4/rtl/rt4_core.sv \
-	cores/radix-rt4/rtl/radix_rt4_core.sv \
-	cores/radix-rt4/rtl/rt4_soc.sv
+	socs/radix-rt4/rtl/legv7_pkg.sv \
+	socs/radix-rt4/rtl/legv7_alu_shifter.sv \
+	socs/radix-rt4/rtl/legv7_a32_decoder.sv \
+	socs/radix-rt4/rtl/legv7_t32_decoder.sv \
+	socs/radix-rt4/rtl/rt4_core.sv \
+	socs/radix-rt4/rtl/radix_rt4_core.sv \
+	socs/radix-rt4/rtl/rt4_soc.sv
 TOP_radix-rt4 := rt4_soc
-TB_radix-rt4  := cores/radix-rt4/tb/tb_rt4.sv
+TB_radix-rt4  := socs/radix-rt4/tb/tb_rt4.sv
 TBTOP_radix-rt4 := tb_rt4
 
 RTL_radix-max0 := \
 	$(COMMON_SV) \
 	$(M9_RTL)/legv7_vfp_unit.sv \
-	cores/radix-max0/rtl/radix_max0_a32_decoder.sv \
-	cores/radix-max0/rtl/radix_max0_core.sv \
-	cores/radix-max0/rtl/radix_max0_cluster.sv
+	socs/radix-max0/rtl/radix_max0_a32_decoder.sv \
+	socs/radix-max0/rtl/radix_max0_core.sv \
+	socs/radix-max0/rtl/radix_max0_cluster.sv
 TOP_radix-max0 := radix_max0_cluster
-TB_radix-max0  := cores/radix-max0/tb/tb_radix_max0.sv
+TB_radix-max0  := socs/radix-max0/tb/tb_radix_max0.sv
 TBTOP_radix-max0 := tb_radix_max0
 
 RTL_radix-max0-performance := \
 	$(COMMON_SV) \
 	$(SCU_RTL)/leg_scu.sv \
-	cores/radix-max0-performance/rtl/radix_max0_perf_vfp.sv \
-	cores/radix-max0-performance/rtl/radix_max0_perf_dual_decoder.sv \
-	cores/radix-max0-performance/rtl/radix_max0_perf_core.sv \
-	cores/radix-max0-performance/rtl/radix_max0_perf_cluster.sv
+	socs/radix-max0-performance/rtl/radix_max0_perf_vfp.sv \
+	socs/radix-max0-performance/rtl/radix_max0_perf_dual_decoder.sv \
+	socs/radix-max0-performance/rtl/radix_max0_perf_core.sv \
+	socs/radix-max0-performance/rtl/radix_max0_perf_cluster.sv
 TOP_radix-max0-performance := radix_max0_perf_cluster
-TB_radix-max0-performance  := cores/radix-max0-performance/tb/tb_radix_max0_perf_dual.sv
+TB_radix-max0-performance  := socs/radix-max0-performance/tb/tb_radix_max0_perf_dual.sv
 TBTOP_radix-max0-performance := tb_radix_max0_perf_dual
 
 RTL_radix-max9 := \
@@ -105,30 +105,30 @@ RTL_radix-max9 := \
 	$(M9_RTL)/radix_max9_core.sv \
 	$(M9_RTL)/max9_soc.sv
 TOP_radix-max9 := max9_soc
-TB_radix-max9  := cores/radix-max9/tb/tb_max9.sv
+TB_radix-max9  := socs/radix-max9/tb/tb_max9.sv
 TBTOP_radix-max9 := tb_max9
 
 RTL_leg-soc-rt4-e3 := \
 	$(COMMON_SV) \
 	$(E3_RTL)/embedded3_core.sv \
 	$(E3_RTL)/radix_embedded3_core.sv \
-	cores/radix-rt4/rtl/rt4_core.sv \
-	cores/radix-rt4/rtl/radix_rt4_core.sv \
-	cores/leg-soc-rt4-e3/rtl/leg_soc_rt4_e3.sv
+	socs/radix-rt4/rtl/rt4_core.sv \
+	socs/radix-rt4/rtl/radix_rt4_core.sv \
+	socs/leg-soc-rt4-e3/rtl/leg_soc_rt4_e3.sv
 TOP_leg-soc-rt4-e3 := leg_soc_rt4_e3
-TB_leg-soc-rt4-e3  := cores/leg-soc-rt4-e3/tb/tb_leg_soc_rt4_e3.sv
+TB_leg-soc-rt4-e3  := socs/leg-soc-rt4-e3/tb/tb_leg_soc_rt4_e3.sv
 TBTOP_leg-soc-rt4-e3 := tb_leg_soc_rt4_e3
 
 RTL_leg-soc-biglittle := \
 	$(SCU_RTL)/leg_write_arbiter.sv \
 	$(COMMON_SV) \
 	$(SCU_RTL)/leg_scu.sv \
-	cores/radix-max0-performance/rtl/radix_max0_perf_vfp.sv \
-	cores/radix-max0-performance/rtl/radix_max0_perf_dual_decoder.sv \
-	cores/radix-max0-performance/rtl/radix_max0_perf_core.sv \
-	cores/leg-soc-biglittle/rtl/leg_soc_biglittle.sv
+	socs/radix-max0-performance/rtl/radix_max0_perf_vfp.sv \
+	socs/radix-max0-performance/rtl/radix_max0_perf_dual_decoder.sv \
+	socs/radix-max0-performance/rtl/radix_max0_perf_core.sv \
+	socs/leg-soc-biglittle/rtl/leg_soc_biglittle.sv
 TOP_leg-soc-biglittle := leg_soc_biglittle
-TB_leg-soc-biglittle  := cores/leg-soc-biglittle/tb/tb_leg_soc_biglittle.sv
+TB_leg-soc-biglittle  := socs/leg-soc-biglittle/tb/tb_leg_soc_biglittle.sv
 TBTOP_leg-soc-biglittle := tb_leg_soc_biglittle
 
 ALL_CORES := \
@@ -206,14 +206,14 @@ sim: check-verilator
 		-o V$(TBTOP_$(CORE)) \
 		$(RTL_$(CORE)) $(TB_$(CORE))
 	@echo "=== [SIM] Running $(CORE) smoke test ==="
-	@cd cores/$(CORE) && ../../$(BUILD_DIR)/$(CORE)/obj_dir/V$(TBTOP_$(CORE))
+	@cd socs/$(CORE) && ../../$(BUILD_DIR)/$(CORE)/obj_dir/V$(TBTOP_$(CORE))
 
 clean:
 	@rm -rf $(BUILD_DIR)
-	@find cores -maxdepth 3 \( -name "xsim.dir" -o -name "*.pb" -o -name "*.jou" -o -name "*.log" -o -name "obj_dir" \) -exec rm -rf {} + 2>/dev/null || true
+	@find socs -maxdepth 3 \( -name "xsim.dir" -o -name "*.pb" -o -name "*.jou" -o -name "*.log" -o -name "obj_dir" \) -exec rm -rf {} + 2>/dev/null || true
 	@echo "[OK] Cleaned build and simulation artifacts."
 
 
 .PHONY: sim-smp
 sim-smp:
-	python cores/leg-soc-biglittle/run_smp.py
+	python socs/leg-soc-biglittle/run_smp.py

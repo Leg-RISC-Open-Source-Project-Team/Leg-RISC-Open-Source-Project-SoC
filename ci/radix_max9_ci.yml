@@ -2,16 +2,16 @@ name: Radix-Max9 RTL Lint & Simulation Regression
 
 on:
   push:
-    paths: ['cores/radix-max9/**']
+    paths: ['socs/radix-max9/**']
   pull_request:
-    paths: ['cores/radix-max9/**']
+    paths: ['socs/radix-max9/**']
 
 jobs:
   verilator-regression:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: cores/radix-max9
+        working-directory: socs/radix-max9
     steps:
       - uses: actions/checkout@v4
       - name: Install Verilator

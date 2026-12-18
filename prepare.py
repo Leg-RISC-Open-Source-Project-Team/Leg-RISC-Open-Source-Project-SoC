@@ -18,7 +18,7 @@ if len(sys.argv)==1:
 files = json.loads((root / "ip-lock.json").read_text())
 pending = {}
 for name,digest in files.items():
-    dest = root/name
+    dest = root / ("socs/" + name[len("cores/"):] if name.startswith("cores/") else name)
     data = (source/name).read_bytes() if len(sys.argv)>1 else subprocess.check_output(git+["show",rev+":"+name])
     data = data.replace(b"\r\n",b"\n")
     if hashlib.sha256(data).hexdigest()!=digest:
