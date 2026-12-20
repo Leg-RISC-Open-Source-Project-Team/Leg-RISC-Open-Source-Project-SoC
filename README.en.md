@@ -4,7 +4,7 @@
 
 # Leg RISC — SoC and system verification
 
-Integrated Radix systems with heterogeneous SMP and AMP, MCU, Linux and FPGA examples.
+Integrated Radix systems with LegFabric-MC / LegSCU / LegSLC interconnects, heterogeneous SMP/AMP, MCU, Linux and FPGA examples.
 
 [简体中文](./README.md) · **English** · [日本語](./README.ja.md) · [Org Home](https://github.com/Leg-RISC-Open-Source-Project-Team) · [ISA Repo](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA) · [IP](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP)
 

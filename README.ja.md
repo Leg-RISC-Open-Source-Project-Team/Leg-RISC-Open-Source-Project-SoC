@@ -4,7 +4,7 @@
 
 # Leg RISC — SoC とシステム検証
 
-Radix を使った異種 SMP・AMP、MCU、Linux、FPGA の実装例。
+Radix コアと LegFabric-MC / LegSCU / LegSLC 相互接続を用いた異種 SMP・AMP、MCU、Linux、FPGA の実装例。
 
 [简体中文](./README.md) · [English](./README.en.md) · **日本語** · [組織ホーム](https://github.com/Leg-RISC-Open-Source-Project-Team) · [ISA リポジトリ](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA) · [IP](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP)
 
