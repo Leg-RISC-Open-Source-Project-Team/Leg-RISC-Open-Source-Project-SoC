@@ -1,0 +1,9 @@
+Leg RISC Open Source Project — SoC & System Verification
+Copyright 2026 Leg RISC Open Source Project Contributors.
+
+- SoC integration RTL, firmware, simulation harnesses, and FPGA project scripts
+  are licensed under the Apache License, Version 2.0 (see LICENSE).
+- Documentation (`*.md`) is additionally available under CC-BY-4.0
+  (https://creativecommons.org/licenses/by/4.0/legalcode).
+- Neither Apache-2.0 nor CC-BY-4.0 grants any license to third-party patents or
+  trademarks. See PATENT_AND_TRADEMARK_POLICY.md for patent-epoch gating rules.
