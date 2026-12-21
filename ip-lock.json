@@ -1,5 +1,5 @@
 {
-  "common/legv7/leg_vfp_fpu.sv": "10ad046196634ebafa0bb7aa48a6938d2fa79d32dcbd81b641c6fb93d9a725df",
+  "common/legv7/leg_vfp_fpu.sv": "83a0be0f1afafebd26a06a2980cba27e0823a6db79578730c9daf13e19cdf6dc",
   "cores/leg-fabric-mc/rtl/leg_fabric_mc.sv": "b149ecaaa0a5d70402b14f66cd12a9b97ca2b45443399f3c2af76c7065360e1d",
   "cores/leg-scu/rtl/leg_scu.sv": "378b090eb48a348359567b07f3e225f1bda3790a73eed7930b8c786c8a083796",
   "cores/leg-scu/rtl/leg_write_arbiter.sv": "5c441c57889f3bc6fa0fa1ef644c49be03a4ed6226f620d3f07496886d4b21fe",
@@ -33,7 +33,7 @@
   "cores/radix-max9/rtl/legv7_pkg.sv": "cac76709f04f8e40275c64047f4c38cea99c6025a2a3d0cc9afba63eeba77ce9",
   "cores/radix-max9/rtl/legv7_t32_decoder.sv": "794dad6de594c1c6d2bd54a102a1b651dca2773e1a744c58a09489ee7d1e86e2",
   "cores/radix-max9/rtl/legv7_vfp_unit.sv": "d3ec6fd6c7d651995e34cd351f451164477d3fc13b4f6a43a7664e6a73d8603f",
-  "cores/radix-max9/rtl/max9_core.sv": "e1f8cd997078d14daa62cb98c03a66acb615ef19a7cedbe1f5810513df4ed1eb",
+  "cores/radix-max9/rtl/max9_core.sv": "fe050a3a05439a3ac02853f36d665fe8d7440e6cc0563e9e5bd1b623b1636c7b",
   "cores/radix-max9/rtl/radix_max9_core.sv": "a4e85a9e66936b9b42063bc974a6331dfba4af3668abef4a6d9b3ea570996761",
   "cores/radix-rt4/rtl/legv7_a32_decoder.sv": "614754bf43ebbbb827af747437c9e94bfad3c8ff1e2a8159b68f6f35d8cfb14a",
   "cores/radix-rt4/rtl/legv7_alu_shifter.sv": "998cdf3a474e5cd4410d5eb301ff5a8ec977be10d2e90956a01e1691380c346f",
