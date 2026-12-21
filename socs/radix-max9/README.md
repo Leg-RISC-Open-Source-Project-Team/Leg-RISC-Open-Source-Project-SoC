@@ -28,7 +28,7 @@
 | :--- | :--- |
 | [`docs/RADIX_MAX9_TECHNICAL_REFERENCE_MANUAL.md`](./docs/RADIX_MAX9_TECHNICAL_REFERENCE_MANUAL.md) | **《Radix-Max9 处理器技术参考手册与 Linux SoC 集成指南》**（Tomasulo/ROB 乱序管线、CP15 `VMSAv7` MMU 寄存器表、二级 PTW、`VFPv3-D16` 惰性切换与 Zynq DDR3 Linux 地址映射） |
 | [`rtl/radix_max9_core.sv`](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/cores/radix-max9/rtl/radix_max9_core.sv) · [`rtl/max9_core.sv`](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/cores/radix-max9/rtl/max9_core.sv) | `Radix-Max9` 乱序双发射核心顶层（100% 厂商中立 SystemVerilog-2012） |
-| [`rtl/legv7_vfp_unit.sv`](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/cores/radix-max9/rtl/legv7_vfp_unit.sv) | 32 单精度寄存器 IEEE-754 `VFPv3-D16` 浮点算术与比较单元 |
+| [`common/legv7/leg_vfp_fpu.sv`](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/common/legv7/leg_vfp_fpu.sv) | 完整 16×64-bit IEEE-754 `VFPv3-D16`（FP32/FP64）浮点执行单元 |
 | [`rtl/max9_soc.sv`](./rtl/max9_soc.sv) · [`tb/tb_max9.sv`](./tb/tb_max9.sv) | 零等待裸机二级页表 + `VFPv3` + 超标量 IPC 测量 SoC 与自检测试台（`0xA909CAFE`, `1.918 IPC`） |
 | [`linux_soc/`](./linux_soc/) | **Zynq `S_AXI_HP0` 64MB DDR3 Linux SoC**（含 [`max9_zynq_linux_soc.sv`](./linux_soc/rtl/max9_zynq_linux_soc.sv)、设备树 [`legv7_max9_zynq.dts`](./linux_soc/dts/legv7_max9_zynq.dts)、Vivado BD 脚本及内核 VMM + `/init` 验收测试台 [`tb_max9_zynq_linux.sv`](./linux_soc/tb/tb_max9_zynq_linux.sv)） |
 | [`leg_radix_max9.core`](./leg_radix_max9.core) · [`RELEASE_MANIFEST.json`](./RELEASE_MANIFEST.json) | FuseSoC `CAPI=2` 核心描述文件与实板/Linux 验收溯源清单 |

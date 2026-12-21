@@ -1,4 +1,4 @@
-# Radix-Max0 — 1–4 Core Cache-Coherent SMP Processor Cluster (`Leg v6` / `Legv6SMP`)
+# Radix-Max0 — 1–4 Core Cache-Coherent SMP Processor Cluster (`Leg v6` / `Legv6Max`)
 
 - **RTL**: [`rtl/radix_max0_core.sv`](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/cores/radix-max0/rtl/radix_max0_core.sv) · [`rtl/radix_max0_a32_decoder.sv`](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/cores/radix-max0/rtl/radix_max0_a32_decoder.sv) · [`rtl/radix_max0_cluster.sv`](./rtl/radix_max0_cluster.sv)
 - **TRM**: [**简体中文**](./docs/RADIX_MAX0_TECHNICAL_REFERENCE_MANUAL.md) · [**English**](./docs/RADIX_MAX0_TECHNICAL_REFERENCE_MANUAL.en.md) · [**日本語**](./docs/RADIX_MAX0_TECHNICAL_REFERENCE_MANUAL.ja.md)

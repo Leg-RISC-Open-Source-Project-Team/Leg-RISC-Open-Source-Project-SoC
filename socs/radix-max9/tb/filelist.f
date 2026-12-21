@@ -2,7 +2,7 @@ rtl/legv7_pkg.sv
 rtl/legv7_alu_shifter.sv
 rtl/legv7_a32_decoder.sv
 rtl/legv7_t32_decoder.sv
-rtl/legv7_vfp_unit.sv
+../../common/legv7/leg_vfp_fpu.sv
 rtl/leg_fast_div.sv
 rtl/leg_bp_tagescl.sv
 rtl/leg_dsb_cache.sv

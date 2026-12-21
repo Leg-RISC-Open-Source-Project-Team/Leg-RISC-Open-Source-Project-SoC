@@ -100,7 +100,7 @@ RTL_radix-max9 := \
 	$(M9_RTL)/legv7_alu_shifter.sv \
 	$(M9_RTL)/legv7_a32_decoder.sv \
 	$(M9_RTL)/legv7_t32_decoder.sv \
-	$(M9_RTL)/legv7_vfp_unit.sv \
+	common/legv7/leg_vfp_fpu.sv \
 	$(M9_RTL)/leg_fast_div.sv \
 	$(M9_RTL)/leg_bp_tagescl.sv \
 	$(M9_RTL)/leg_dsb_cache.sv \
