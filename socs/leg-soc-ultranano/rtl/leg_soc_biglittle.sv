@@ -1,6 +1,6 @@
 `timescale 1ns / 1ps
 ////////////////////////////////////////////////////////////////////////////////
-// Project: Leg RISC Open Source Project — 1+1 Transparent Heterogeneous big.LITTLE SMP
+// Project: Leg RISC Open Source Project — 1+1 Transparent Heterogeneous ultra.NANO SMP
 // Module:  leg_soc_biglittle
 // Clean-Room Transparent Heterogeneous Dual-Core SMP Cluster (Zero Black-Box):
 //   - Core 0 (Big):    Radix-Max0Performance (ENABLE_DUAL_ISSUE = 1, capacity = 1024)

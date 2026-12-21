@@ -101,6 +101,11 @@ RTL_radix-max9 := \
 	$(M9_RTL)/legv7_a32_decoder.sv \
 	$(M9_RTL)/legv7_t32_decoder.sv \
 	$(M9_RTL)/legv7_vfp_unit.sv \
+	$(M9_RTL)/leg_fast_div.sv \
+	$(M9_RTL)/leg_bp_tagescl.sv \
+	$(M9_RTL)/leg_dsb_cache.sv \
+	$(M9_RTL)/leg_mmu_tlb.sv \
+	$(M9_RTL)/leg_cache_hier.sv \
 	$(M9_RTL)/max9_core.sv \
 	$(M9_RTL)/radix_max9_core.sv \
 	$(M9_RTL)/max9_soc.sv
@@ -119,17 +124,17 @@ TOP_leg-soc-rt4-e3 := leg_soc_rt4_e3
 TB_leg-soc-rt4-e3  := socs/leg-soc-rt4-e3/tb/tb_leg_soc_rt4_e3.sv
 TBTOP_leg-soc-rt4-e3 := tb_leg_soc_rt4_e3
 
-RTL_leg-soc-biglittle := \
+RTL_leg-soc-ultranano := \
 	$(SCU_RTL)/leg_write_arbiter.sv \
 	$(COMMON_SV) \
 	$(SCU_RTL)/leg_scu.sv \
 	socs/radix-max0-performance/rtl/radix_max0_perf_vfp.sv \
 	socs/radix-max0-performance/rtl/radix_max0_perf_dual_decoder.sv \
 	socs/radix-max0-performance/rtl/radix_max0_perf_core.sv \
-	socs/leg-soc-biglittle/rtl/leg_soc_biglittle.sv
-TOP_leg-soc-biglittle := leg_soc_biglittle
-TB_leg-soc-biglittle  := socs/leg-soc-biglittle/tb/tb_leg_soc_biglittle.sv
-TBTOP_leg-soc-biglittle := tb_leg_soc_biglittle
+	socs/leg-soc-ultranano/rtl/leg_soc_biglittle.sv
+TOP_leg-soc-ultranano := leg_soc_biglittle
+TB_leg-soc-ultranano  := socs/leg-soc-ultranano/tb/tb_leg_soc_biglittle.sv
+TBTOP_leg-soc-ultranano := tb_leg_soc_biglittle
 
 ALL_CORES := \
 	leg-scu \
@@ -142,7 +147,7 @@ ALL_CORES := \
 	radix-max0-performance \
 	radix-max9 \
 	leg-soc-rt4-e3 \
-	leg-soc-biglittle
+	leg-soc-ultranano
 
 # Non-fatal style warnings suppressed so lint strictly catches syntax/elaboration/type errors
 VERILATOR_LINT_FLAGS ?= --lint-only --sv -Wno-lint -Wno-TIMESCALEMOD -Wno-UNOPTFLAT
@@ -167,7 +172,7 @@ help:
 	@echo "  make lint"
 	@echo "  make sim"
 	@echo "  make sim CORE=leg-scu"
-	@echo "  make sim CORE=leg-soc-biglittle"
+	@echo "  make sim CORE=leg-soc-ultranano"
 
 check-verilator:
 	@command -v $(VERILATOR) >/dev/null 2>&1 || { \
@@ -216,4 +221,4 @@ clean:
 
 .PHONY: sim-smp
 sim-smp:
-	python socs/leg-soc-biglittle/run_smp.py
+	python socs/leg-soc-ultranano/run_smp.py

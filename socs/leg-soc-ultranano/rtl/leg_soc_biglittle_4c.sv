@@ -2,7 +2,7 @@
 ////////////////////////////////////////////////////////////////////////////////
 // Project: Leg RISC Open Source Project — Full-Strength 2..8 CPU SMP
 // Module:  leg_soc_biglittle_4c
-// Parameterized Transparent Heterogeneous big.LITTLE SMP Cluster:
+// Parameterized Transparent Heterogeneous ultra.NANO SMP Cluster:
 //   - Cores 0..NUM_BIG-1        : Max9 OoO when USE_MAX9, otherwise dual-issue Max0P
 //   - Cores NUM_BIG..NUM_CORES-1: LITTLE (ENABLE_DUAL_ISSUE=0, VFPv3-D16, HW_DIV, cap=600)
 //   - Unified LegSCU (1-cycle L1 D$ write-snoop + global LDREX/STREX monitor)

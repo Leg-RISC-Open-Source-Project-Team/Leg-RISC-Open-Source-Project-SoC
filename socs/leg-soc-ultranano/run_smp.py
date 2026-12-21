@@ -12,7 +12,8 @@ common = '../radix-embedded3/rtl/'
 perf = '../radix-max0-performance/rtl/'
 big = '../radix-max9/rtl/'
 files = [common + 'legv7_' + name + '.sv' for name in ('pkg','alu_shifter','a32_decoder','t32_decoder')]
-files += [big+'legv7_vfp_unit.sv', big+'max9_core.sv', '../leg-scu/rtl/leg_scu.sv', '../leg-scu/rtl/leg_write_arbiter.sv']
+files += [big+'legv7_vfp_unit.sv', *[big+name+'.sv' for name in
+          ('leg_fast_div','leg_bp_tagescl','leg_dsb_cache','leg_mmu_tlb','leg_cache_hier','max9_core')], '../leg-scu/rtl/leg_scu.sv', '../leg-scu/rtl/leg_write_arbiter.sv']
 files += [perf+'radix_max0_perf_'+name+'.sv' for name in ('vfp','dual_decoder','core')]
 files += ['rtl/leg_soc_biglittle_4c.sv']
 

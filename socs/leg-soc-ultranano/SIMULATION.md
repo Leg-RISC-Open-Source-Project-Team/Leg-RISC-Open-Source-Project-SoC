@@ -2,7 +2,7 @@
 
 2026-12-18 · Vivado Simulator 2026.1 · RTL 功能仿真
 
-在 SoC 仓库根目录执行 `python prepare.py` 后运行 `python socs/leg-soc-biglittle/run_smp.py`。
+在 SoC 仓库根目录执行 `python prepare.py` 后运行 `python socs/leg-soc-ultranano/run_smp.py`。
 [运行环境和用例选择](README.md) · [测试台](tb/tb_mixed.sv) · [共享固件](sw/mixed.S)
 
 ## 混合核测试
